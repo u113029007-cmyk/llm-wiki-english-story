@@ -1,7 +1,7 @@
 ---
 type: character
 book: potter
-sources: [benjamin-bunny, peter-rabbit]
+sources: [benjamin-bunny, peter-rabbit, mrs-tiggy-winkle]
 ---
 # Mrs. Rabbit（兔媽媽）
 
@@ -19,8 +19,12 @@ sources: [benjamin-bunny, peter-rabbit]
 - 叫 Cottontail 再去拿些洋甘菊。[src: benjamin-bunny ¶15]
 - 因為 Peter 找回衣服而原諒他，把洋蔥掛在廚房天花板上。[src: benjamin-bunny ¶58]
 
+## 在 mrs-tiggy-winkle 篇
+- 沒有出場，只被提到：Mrs. Tiggy-winkle 洗的一條紅手帕是 old Mrs. Rabbit 的，洋蔥味很重。[src: mrs-tiggy-winkle ¶37-38]
+- （推論）可能就是第二篇 Peter 裹著、後來拿來裝洋蔥的那條紅色棉手帕；原文沒說是同一條。[src: mrs-tiggy-winkle ¶38] [src: benjamin-bunny ¶10] [src: benjamin-bunny ¶25]
+
 ## 出現在
-- 篇章：[[peter-rabbit]]、[[benjamin-bunny]]
+- 篇章：[[peter-rabbit]]、[[benjamin-bunny]]、[[mrs-tiggy-winkle]]
 
 ## 相關角色
 - 孩子：[[peter]]、[[flopsy]]、[[mopsy]]、[[cottontail]]

@@ -1,7 +1,7 @@
 ---
 type: character
 book: potter
-sources: [benjamin-bunny, flopsy-bunnies, mr-tod, peter-rabbit]
+sources: [benjamin-bunny, flopsy-bunnies, mr-tod, peter-rabbit, mrs-tiggy-winkle]
 ---
 # Benjamin Bunny（班傑明兔）
 
@@ -28,8 +28,12 @@ sources: [benjamin-bunny, flopsy-bunnies, mr-tod, peter-rabbit]
 - 孩子被 Tommy Brock 偷走，立刻追出去，追蹤途中遇到 Peter，向他求助。[src: mr-tod ¶21] [src: mr-tod ¶27]
 - 這次換他驚慌、猶豫，被 Peter 催著進屋救孩子。[src: mr-tod ¶139] [src: mr-tod ¶144] [src: mr-tod ¶150]
 
+## 在 mrs-tiggy-winkle 篇
+- 和 Peter 一起，是 Lucie 和 Mrs. Tiggy-winkle 下山時最先遇到的動物："the very first that they met were Peter Rabbit and Benjamin Bunny!" [src: mrs-tiggy-winkle ¶54]
+- （推論）和前面幾篇的 Benjamin 是同一隻：名字相同，又和 Peter 一起出現；本篇沒有其他描述。[src: mrs-tiggy-winkle ¶54]
+
 ## 出現在
-- 篇章：[[peter-rabbit]]、[[benjamin-bunny]]、[[flopsy-bunnies]]、[[mr-tod]]
+- 篇章：[[peter-rabbit]]、[[benjamin-bunny]]、[[flopsy-bunnies]]、[[mr-tod]]、[[mrs-tiggy-winkle]]
 - 家：[[benjamin-family-rabbit-hole]]
 
 ## 相關角色

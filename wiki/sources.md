@@ -32,8 +32,8 @@ type: sources
 | `miss-moppet` | The Story of Miss Moppet | raw/potter/miss-moppet.md | 14 | 221 | 第 5 篇候選 |
 | `mr-jeremy-fisher` | The Tale of Mr. Jeremy Fisher | raw/potter/mr-jeremy-fisher.md | 34 | 798 | 第 5 篇候選 |
 | `mr-tod` | The Tale of Mr. Tod | raw/potter/mr-tod.md | 156 | 4834 | 第一批 ingest |
-| `mrs-tiggy-winkle` | The Tale of Mrs. Tiggy-Winkle | raw/potter/mrs-tiggy-winkle.md | 62 | 1275 | 第 5 篇候選 |
-| `mrs-tittlemouse` | The Tale of Mrs. Tittlemouse | raw/potter/mrs-tittlemouse.md | 72 | 1129 | 第 5 篇候選 |
+| `mrs-tiggy-winkle` | The Tale of Mrs. Tiggy-Winkle | raw/potter/mrs-tiggy-winkle.md | 62 | 1275 | 第 6 篇 ingest（2026-11-29，第二次執行） |
+| `mrs-tittlemouse` | The Tale of Mrs. Tittlemouse | raw/potter/mrs-tittlemouse.md | 72 | 1129 | 第 5 篇 ingest（2026-11-23） |
 | `peter-rabbit` | The Tale of Peter Rabbit | raw/potter/peter-rabbit.md | 37 | 948 | 第一批 ingest |
 | `pie-and-the-patty-pan` | The Tale of the Pie and the Patty-Pan | raw/potter/pie-and-the-patty-pan.md | 121 | 2834 | 第 5 篇候選 |
 | `pigling-bland` | The Tale of Pigling Bland | raw/potter/pigling-bland.md | 125 | 3389 | 第 5 篇候選 |

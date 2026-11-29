@@ -1,12 +1,12 @@
 ---
 type: overview
 book: potter
-sources: [benjamin-bunny, flopsy-bunnies, mr-tod, peter-rabbit]
+sources: [benjamin-bunny, flopsy-bunnies, mr-tod, peter-rabbit, mrs-tittlemouse, mrs-tiggy-winkle]
 ---
 # Beatrix Potter 故事集總覽
 
 ## 目前已 ingest
-- 篇章：[[peter-rabbit]]、[[benjamin-bunny]]、[[flopsy-bunnies]]、[[mr-tod]]、[[mrs-tittlemouse]]
+- 篇章：[[peter-rabbit]]、[[benjamin-bunny]]、[[flopsy-bunnies]]、[[mr-tod]]、[[mrs-tittlemouse]]、[[mrs-tiggy-winkle]]
 
 ## 跨篇角色（目前）
 - 主角：[[peter]]
@@ -20,8 +20,10 @@ sources: [benjamin-bunny, flopsy-bunnies, mr-tod, peter-rabbit]
 - 對手：[[mr-tod-character]]、[[tommy-brock]]
 - Flopsy、Mopsy、Cottontail 從第一篇就出現，Flopsy 和 Cottontail 到第四篇還有戲份；Thomasina Tittlemouse 在第三篇救了小兔子。[src: peter-rabbit ¶1] [src: mr-tod ¶12] [src: mr-tod ¶36] [src: flopsy-bunnies ¶30]
 - 其他角色：[[flopsy]]、[[mopsy]]、[[cottontail]]、[[thomasina-tittlemouse]]
+- 第六篇的主角是住在 Little-town 農場的小女孩 Lucie 和洗衣婦 Mrs. Tiggy-winkle；Peter Rabbit 和 Benjamin Bunny 在結尾出場。[src: mrs-tiggy-winkle ¶2] [src: mrs-tiggy-winkle ¶24] [src: mrs-tiggy-winkle ¶54]
+- 主要角色：[[lucie]]、[[mrs-tiggy-winkle-character]]
 - 地點從花園和兔子洞，擴展到垃圾堆、McGregor 家，以及 Mr. Tod 的兩個家。[src: peter-rabbit ¶8] [src: flopsy-bunnies ¶9] [src: flopsy-bunnies ¶37] [src: mr-tod ¶24] [src: mr-tod ¶43]
-- 出現地點：[[mr-mcgregors-garden]]、[[fir-tree-rabbit-hole]]、[[the-wood]]、[[mr-mcgregors-rubbish-heap]]、[[mr-mcgregors-house]]、[[benjamin-family-rabbit-hole]]、[[mr-tod-stick-house]]、[[bull-banks-house]]、[[mrs-tittlemouse-house]]
+- 出現地點：[[mr-mcgregors-garden]]、[[fir-tree-rabbit-hole]]、[[the-wood]]、[[mr-mcgregors-rubbish-heap]]、[[mr-mcgregors-house]]、[[benjamin-family-rabbit-hole]]、[[mr-tod-stick-house]]、[[bull-banks-house]]、[[mrs-tittlemouse-house]]、[[little-town]]、[[mrs-tiggy-winkle-kitchen]]
 
 ## 綜合整理
 - 第一篇的核心衝突：兔媽媽禁止去 Mr. McGregor 的花園，Peter 不聽話跑進去。[src: peter-rabbit ¶3] [src: peter-rabbit ¶8]
@@ -35,3 +37,5 @@ sources: [benjamin-bunny, flopsy-bunnies, mr-tod, peter-rabbit]
 - （推論）第五篇的 Mrs. Tittlemouse 就是第三篇救小兔子的 Thomasina Tittlemouse，詳見 [[thomasina-tittlemouse]]。[src: flopsy-bunnies ¶14] [src: mrs-tittlemouse ¶53]
 - 名字差異：Benjamin 的爸爸在第二篇叫 old Mr. Benjamin Bunny，第四篇叫 old Mr. Bouncer，詳見 [[old-mr-benjamin-bunny]]。[src: benjamin-bunny ¶28] [src: mr-tod ¶11]
 - 五篇靠同一個兔子家族串起來，第五篇靠 Thomasina Tittlemouse 接上，跨篇整理見 [[family-five-stories]]。[src: flopsy-bunnies ¶5] [src: mr-tod ¶12] [src: flopsy-bunnies ¶14]
+- 第六篇的主角是人類小女孩 Lucie，故事在 Little-town 農場和後山 Mrs. Tiggy-winkle 的廚房，最後揭曉 Mrs. Tiggy-winkle 是刺蝟。[src: mrs-tiggy-winkle ¶2] [src: mrs-tiggy-winkle ¶20] [src: mrs-tiggy-winkle ¶60]
+- （推論）第六篇靠 Peter、Benjamin 和 old Mrs. Rabbit 的紅手帕接上兔子家族，詳見 [[mrs-tiggy-winkle]]。[src: mrs-tiggy-winkle ¶38] [src: mrs-tiggy-winkle ¶49] [src: mrs-tiggy-winkle ¶54]

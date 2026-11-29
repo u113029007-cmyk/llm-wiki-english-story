@@ -19,6 +19,7 @@ type: index
 - [[flopsy-bunnies]]：The Tale of the Flopsy Bunnies，小兔子吃萵苣睡著被裝進麻袋
 - [[mr-tod]]：The Tale of Mr. Tod，小兔子被 Tommy Brock 偷走，Peter 和 Benjamin 去救
 - [[mrs-tittlemouse]]：The Tale of Mrs. Tittlemouse，愛乾淨的林鼠和不請自來的 Mr. Jackson
+- [[mrs-tiggy-winkle]]：The Tale of Mrs. Tiggy-Winkle，Lucie 找手帕，遇到山裡的洗衣婦
 
 ### 角色
 - [[peter]]：調皮的主角，穿藍外套
@@ -33,6 +34,8 @@ type: index
 - [[mr-tod-character]]：Mr. Tod（推論為狐狸）
 - [[tommy-brock]]：Tommy Brock（原文稱 the badger）
 - [[benjamin-bunny-character]]：Peter 的表哥/表弟，第二篇主角
+- [[lucie]]：住在 Little-town 農場、老是弄丟手帕的小女孩
+- [[mrs-tiggy-winkle-character]]：住在山裡的洗衣婦，最後揭曉是刺蝟
 
 ### 地點
 - [[mr-mcgregors-garden]]：麥奎格先生的花園
@@ -44,6 +47,8 @@ type: index
 - [[mr-tod-stick-house]]：Mr. Tod 在樹林裡的木棍屋
 - [[bull-banks-house]]：Mr. Tod 在 Bull Banks 頂上的家
 - [[mrs-tittlemouse-house]]：Mrs. Tittlemouse 在樹籬下的家
+- [[little-town]]：Lucie 住的農場
+- [[mrs-tiggy-winkle-kitchen]]：Mrs. Tiggy-winkle 在山裡的廚房
 
 ### 單字
-- [[naughty]]、[[mischief]]、[[lettuces]]、[[radishes]]、[[parsley]]、[[frightened]]、[[sieve]]、[[camomile-tea]]、[[cousin]]、[[widow]]、[[poorly]]、[[scarecrow]]、[[clogs]]、[[onions]]、[[basket]]、[[greenhouse]]、[[soporific]]、[[slumber]]、[[sack]]、[[rubbish]]、[[doleful]]、[[despair]]、[[resourceful]]、[[improvident]]、[[disagreeable]]、[[badger]]、[[snoring]]、[[oven]]、[[tunnel]]、[[furious]]、[[pail]]、[[grinning]]、[[tidy]]、[[storeroom]]、[[cross]]、[[intrusion]]、[[honey]]、[[visitors]]、[[toad]]、[[spring-cleaning]]
+- [[naughty]]、[[mischief]]、[[lettuces]]、[[radishes]]、[[parsley]]、[[frightened]]、[[sieve]]、[[camomile-tea]]、[[cousin]]、[[widow]]、[[poorly]]、[[scarecrow]]、[[clogs]]、[[onions]]、[[basket]]、[[greenhouse]]、[[soporific]]、[[slumber]]、[[sack]]、[[rubbish]]、[[doleful]]、[[despair]]、[[resourceful]]、[[improvident]]、[[disagreeable]]、[[badger]]、[[snoring]]、[[oven]]、[[tunnel]]、[[furious]]、[[pail]]、[[grinning]]、[[tidy]]、[[storeroom]]、[[cross]]、[[intrusion]]、[[honey]]、[[visitors]]、[[toad]]、[[spring-cleaning]]、[[pinny]]、[[stile]]、[[prickles]]、[[starch]]、[[washerwoman]]、[[hedgehog]]

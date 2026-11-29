@@ -1,7 +1,7 @@
 ---
 type: vocabulary
 book: potter
-sources: [mr-tod, peter-rabbit]
+sources: [mr-tod, peter-rabbit, mrs-tiggy-winkle]
 ---
 # frightened
 
@@ -11,6 +11,7 @@ sources: [mr-tod, peter-rabbit]
 ## 原文例句
 - "Peter was most dreadfully frightened" [src: peter-rabbit ¶14]
 - "But Benjamin was frightened" [src: mr-tod ¶139]
+- "A little frightened voice called out" [src: mrs-tiggy-winkle ¶19]
 
 ## 出現在
-- 篇章：[[peter-rabbit]]、[[mr-tod]]
+- 篇章：[[peter-rabbit]]、[[mr-tod]]、[[mrs-tiggy-winkle]]

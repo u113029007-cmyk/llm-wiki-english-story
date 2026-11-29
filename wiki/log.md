@@ -183,3 +183,13 @@ type: log
 - AGENTS.md 第 7 節 AI 審查標題：原本寫「兔子系列 4 篇 ingest 完後」，改成「ingest 後開新對話執行」，對應首頁 graph 階段一第 7 步。
 - topic-slides.md 的 graph 補「整理成 query 頁」與「新對話審查」兩個節點和退回路線，節點權限表加「新對話審查」一列；原本只寫在完成標準與 log.md，和首頁 graph 不一致。
 - 這兩個問題都是「規則檔沒跟著改，也沒有關卡檢查」，Joanna 決定直接修正。
+
+## [2026-11-29] ingest | The Tale of Mrs. Tiggy-Winkle（第 6 篇，第二次執行）
+- 觸發：Joanna 說「ingest mrs-tiggy-winkle」。選篇依據：原文出現 Peter Rabbit、Benjamin Bunny，可測試跨篇認定規則（腳本計算角色名出現次數）。
+- plan_reading.py：62 段，超過 60，分 2 段（¶1-31、¶32-62）；筆記 notes/mrs-tiggy-winkle.md。（ingest 前在對話中誤說「62 段不用分段讀」，腳本判定為準。）
+- 新增頁面：stories/mrs-tiggy-winkle；characters/lucie、mrs-tiggy-winkle-character；places/little-town、mrs-tiggy-winkle-kitchen；vocabulary/pinny、stile、prickles、starch、washerwoman、hedgehog。
+- 更新頁面：peter、benjamin-bunny-character、mrs-rabbit（加本篇段落與跨篇推論）、onions、basket、frightened（跨篇單字）、potter-overview、index、sources。
+- 依規則標（推論）：本篇 Peter Rabbit、Benjamin Bunny 與前幾篇是同一隻；old Mrs. Rabbit 洋蔥味的紅手帕可能是第二篇 Peter 的紅色棉手帕；「和前五篇不同，主角是人類」。敘述者原文用 I，不寫性別。
+- 依新規則寫：故事頁每條附原文、其他頁引用的段落都寫進故事頁。
+- lint 第 1 輪全過（84 頁、1276 個出處、502 個英文引句）。
+- 自我重讀修正 3 處：(1) pinny 的中文解釋原本加了「pinafore 的口語說法」，是外部知識，刪除；(2) stile 的解釋簡化成翻譯；(3) sources.md 狀態欄 mrs-tittlemouse 還寫「第 5 篇候選」，改成已 ingest。第 (3) 和 AGENTS.md 進度沒更新是同一類：狀態寫在檔案裡，沒有關卡檢查。

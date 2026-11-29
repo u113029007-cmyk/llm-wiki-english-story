@@ -1,7 +1,7 @@
 ---
 type: vocabulary
 book: potter
-sources: [benjamin-bunny, peter-rabbit]
+sources: [benjamin-bunny, peter-rabbit, mrs-tiggy-winkle]
 ---
 # basket
 
@@ -11,6 +11,7 @@ sources: [benjamin-bunny, peter-rabbit]
 ## 原文例句
 - "he hid himself and Peter and the onions underneath a large basket." [src: benjamin-bunny ¶37]
 - "Then old Mrs. Rabbit took a basket and her umbrella" [src: peter-rabbit ¶6]
+- "and at last the basket was empty!" [src: mrs-tiggy-winkle ¶49]
 
 ## 出現在
-- 篇章：[[benjamin-bunny]]、[[peter-rabbit]]
+- 篇章：[[benjamin-bunny]]、[[peter-rabbit]]、[[mrs-tiggy-winkle]]

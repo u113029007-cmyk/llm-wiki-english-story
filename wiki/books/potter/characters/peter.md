@@ -1,7 +1,7 @@
 ---
 type: character
 book: potter
-sources: [benjamin-bunny, flopsy-bunnies, mr-tod, peter-rabbit]
+sources: [benjamin-bunny, flopsy-bunnies, mr-tod, peter-rabbit, mrs-tiggy-winkle]
 ---
 # Peter（彼得兔）
 
@@ -26,8 +26,13 @@ sources: [benjamin-bunny, flopsy-bunnies, mr-tod, peter-rabbit]
 - 還是穿藍外套，在草地找蒲公英。[src: mr-tod ¶27]
 - 變得冷靜、會推理，推斷出 Tommy Brock 的去向，並帶 Benjamin 救孩子。[src: mr-tod ¶35-36] [src: mr-tod ¶138]
 
+## 在 mrs-tiggy-winkle 篇
+- （推論）本篇的 Peter Rabbit 和前面幾篇是同一隻：名字相同，而且都有藍外套；原文沒說這篇的時間先後。[src: mrs-tiggy-winkle ¶49] [src: mrs-tiggy-winkle ¶54] [src: peter-rabbit ¶16]
+- 他的藍外套送洗後縮水很多："a very much shrunk blue jacket belonging to Peter Rabbit" [src: mrs-tiggy-winkle ¶49]
+- 是 Lucie 和 Mrs. Tiggy-winkle 下山時最先遇到的動物之一，和 Benjamin 一起。[src: mrs-tiggy-winkle ¶54]
+
 ## 出現在
-- 篇章：[[peter-rabbit]]、[[benjamin-bunny]]、[[flopsy-bunnies]]、[[mr-tod]]
+- 篇章：[[peter-rabbit]]、[[benjamin-bunny]]、[[flopsy-bunnies]]、[[mr-tod]]、[[mrs-tiggy-winkle]]
 - 朋友：[[thomasina-tittlemouse]]
 
 ## 相關角色
