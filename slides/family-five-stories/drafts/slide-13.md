@@ -1,9 +1,9 @@
-# 讀完六篇才看得出來④：第五、六篇怎麼接上
-- ⑤ 的主角是一隻林鼠，全名 Thomasina Tittlemouse ｜ "said Mrs. Thomasina Tittlemouse." [wiki: mrs-tittlemouse]
-- （推論）她就是 ③ 咬破麻袋救小兔子的那隻林鼠 ｜ "she was called Thomasina Tittlemouse, a wood mouse with a long tail." [wiki: family-five-stories]
-- ⑥ 下山時最先遇到 Peter 和 Benjamin（推論就是前面那兩隻） ｜ "the very first that they met were Peter Rabbit and Benjamin Bunny!" [wiki: family-five-stories]
-- ⑥ 洗的衣服裡有 Peter 縮水很多的藍外套 ｜ "a very much shrunk blue jacket belonging to Peter Rabbit" [wiki: family-five-stories]
-- （推論）兔媽媽那條洋蔥味很重的紅手帕，可能就是 ② 拿來裝洋蔥的那條 ｜ "that one belongs to old Mrs. Rabbit; and it did so smell of onions!" [wiki: family-five-stories]
-mood: warm [wiki: mrs-tiggy-winkle-kitchen]
+# 讀完六篇才看得出來④：危險與脫身（⑥ 沒有危險）
+- ① 花園：Peter 被網子纏住，麻雀飛來鼓勵他 ｜ "his sobs were overheard by some friendly sparrows, who flew to him in great excitement, and implored him to exert himself." [wiki: peter-rabbit]
+- ② 花園：Benjamin 的爸爸從牆上跳到貓身上 ｜ "He took a tremendous jump off the top of the wall on to the top of the cat" [wiki: benjamin-bunny]
+- ③ 垃圾堆：林鼠在麻袋角咬了一個洞 ｜ "She nibbled a hole in the bottom corner of the sack." [wiki: flopsy-bunnies]
+- ④ Mr. Tod 的家：長大的 Benjamin 從烤爐裡找到孩子 ｜ "He opened the oven door, felt inside, and found something warm and wriggling." [wiki: mr-tod]
+- ⑤ 林鼠自己的家：Mr. Jackson 最後擠不進她的門 ｜ "He smelt the party and came up the bank, but he could not squeeze in at the door." [wiki: mrs-tittlemouse]
+mood: bright [wiki: the-wood]
 type: series
-story: benjamin-bunny, flopsy-bunnies, mrs-tittlemouse, mrs-tiggy-winkle
+story: peter-rabbit, benjamin-bunny, flopsy-bunnies, mr-tod, mrs-tittlemouse
