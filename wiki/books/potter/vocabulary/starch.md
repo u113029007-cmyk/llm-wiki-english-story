@@ -12,5 +12,8 @@ sources: [mrs-tiggy-winkle]
 - "And what are you dipping into the basin of starch?" [src: mrs-tiggy-winkle ¶43]
 - "I'm an excellent clear-starcher!" [src: mrs-tiggy-winkle ¶24]
 
+## 相關單字
+- 相關單字：[[washerwoman]]
+
 ## 出現在
 - 篇章：[[mrs-tiggy-winkle]]

@@ -27,8 +27,8 @@ sources: [benjamin-bunny, flopsy-bunnies, mr-tod, peter-rabbit, mrs-tiggy-winkle
 - 變得冷靜、會推理，推斷出 Tommy Brock 的去向，並帶 Benjamin 救孩子。[src: mr-tod ¶35-36] [src: mr-tod ¶138]
 
 ## 在 mrs-tiggy-winkle 篇
-- （推論）本篇的 Peter Rabbit 和前面幾篇是同一隻：名字相同，而且都有藍外套；原文沒說這篇的時間先後。[src: mrs-tiggy-winkle ¶49] [src: mrs-tiggy-winkle ¶54] [src: peter-rabbit ¶16]
-- 他的藍外套送洗後縮水很多："a very much shrunk blue jacket belonging to Peter Rabbit" [src: mrs-tiggy-winkle ¶49]
+- （推論）本篇的 Peter Rabbit 和前面幾篇是同一隻：名字相同，而且都有藍外套；第二篇外套淋雨後縮水，本篇的藍外套也縮水很多。原文沒說是同一件，也沒說這篇的時間先後。[src: mrs-tiggy-winkle ¶49] [src: mrs-tiggy-winkle ¶54] [src: peter-rabbit ¶16] [src: benjamin-bunny ¶23]
+- 他那件縮水很多的藍外套也在 Mrs. Tiggy-winkle 那裡，原文沒說是怎麼縮水的："a very much shrunk blue jacket belonging to Peter Rabbit" [src: mrs-tiggy-winkle ¶49]
 - 是 Lucie 和 Mrs. Tiggy-winkle 下山時最先遇到的動物之一，和 Benjamin 一起。[src: mrs-tiggy-winkle ¶54]
 
 ## 出現在
@@ -38,3 +38,4 @@ sources: [benjamin-bunny, flopsy-bunnies, mr-tod, peter-rabbit, mrs-tiggy-winkle
 ## 相關角色
 - 家人：[[mrs-rabbit]]、[[flopsy]]、[[mopsy]]、[[cottontail]]、[[benjamin-bunny-character]]、[[old-mr-benjamin-bunny]]
 - 對手：[[mr-mcgregor]]
+- 其他角色：[[lucie]]、[[mrs-tiggy-winkle-character]]

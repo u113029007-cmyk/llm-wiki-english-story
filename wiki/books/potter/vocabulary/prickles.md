@@ -12,5 +12,8 @@ sources: [mrs-tiggy-winkle]
 - "that little person had prickles!" [src: mrs-tiggy-winkle ¶22]
 - "and covered with prickles!" [src: mrs-tiggy-winkle ¶59]
 
+## 相關單字
+- 相關單字：[[hedgehog]]
+
 ## 出現在
 - 篇章：[[mrs-tiggy-winkle]]

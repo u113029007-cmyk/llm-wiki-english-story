@@ -42,3 +42,4 @@ sources: [benjamin-bunny, flopsy-bunnies, mr-tod, peter-rabbit, mrs-tiggy-winkle
 - 妻子：[[flopsy]]
 - 孩子：[[flopsy-bunnies-children]]
 - 阿姨/姑姑：[[mrs-rabbit]]
+- 其他角色：[[lucie]]、[[mrs-tiggy-winkle-character]]

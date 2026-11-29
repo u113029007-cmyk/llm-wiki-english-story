@@ -11,5 +11,8 @@ sources: [mrs-tiggy-winkle]
 ## 原文例句
 - "and to thank the washerwoman" [src: mrs-tiggy-winkle ¶57]
 
+## 相關單字
+- 相關單字：[[starch]]
+
 ## 出現在
 - 篇章：[[mrs-tiggy-winkle]]

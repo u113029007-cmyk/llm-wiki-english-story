@@ -21,7 +21,8 @@ sources: [benjamin-bunny, peter-rabbit, mrs-tiggy-winkle]
 
 ## 在 mrs-tiggy-winkle 篇
 - 沒有出場，只被提到：Mrs. Tiggy-winkle 洗的一條紅手帕是 old Mrs. Rabbit 的，洋蔥味很重。[src: mrs-tiggy-winkle ¶37-38]
-- （推論）可能就是第二篇 Peter 裹著、後來拿來裝洋蔥的那條紅色棉手帕；原文沒說是同一條。[src: mrs-tiggy-winkle ¶38] [src: benjamin-bunny ¶10] [src: benjamin-bunny ¶25]
+- （推論）本篇的 old Mrs. Rabbit 就是前面幾篇的兔媽媽：名字相同，第一篇也叫她 old Mrs. Rabbit。[src: mrs-tiggy-winkle ¶38] [src: peter-rabbit ¶6]
+- （推論）那條紅手帕可能就是第二篇 Peter 裹著、後來拿來裝洋蔥、最後帶回家折好的那條紅色棉手帕；原文沒說是同一條。[src: mrs-tiggy-winkle ¶38] [src: benjamin-bunny ¶10] [src: benjamin-bunny ¶25] [src: benjamin-bunny ¶58]
 
 ## 出現在
 - 篇章：[[peter-rabbit]]、[[benjamin-bunny]]、[[mrs-tiggy-winkle]]
@@ -29,3 +30,4 @@ sources: [benjamin-bunny, peter-rabbit, mrs-tiggy-winkle]
 ## 相關角色
 - 孩子：[[peter]]、[[flopsy]]、[[mopsy]]、[[cottontail]]
 - 姪子/外甥：[[benjamin-bunny-character]]
+- 其他角色：[[mrs-tiggy-winkle-character]]

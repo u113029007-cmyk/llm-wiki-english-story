@@ -1,9 +1,8 @@
-# 小測驗①：故事
-- Q1：哪兩篇的劇情是接著發生的？ → ① 和 ②（推論）：② 回花園拿 ① 被掛在稻草人上的衣服 [wiki: family-five-stories]
-- Q2：Benjamin 長大後娶了誰？ → cousin（表或堂）Flopsy，也就是 Peter 的姊妹 [wiki: family-five-stories]
-- Q3：誰咬破麻袋救了 Flopsy Bunnies？ → 林鼠 Thomasina Tittlemouse [wiki: family-five-stories]
-- Q4：（推論題）第五篇靠誰接上家族故事？ → Thomasina Tittlemouse，推論兩篇是同一隻 [wiki: family-five-stories]
-- Q5：第一篇 Peter 在花園裡怎麼逃出來？ → 麻雀鼓勵他之後，他扭身逃出，留下外套 [wiki: family-five-stories]
-mood: warm [wiki: fir-tree-rabbit-hole]
-type: quiz
+# 總結：彼得兔故事集是什麼？
+- 前四篇是一個兔子家族的故事：Peter 一家和表親 Benjamin 一家，從小孩寫到長大、有了孩子 ｜ "in the neatest, sandiest hole of all lived Benjamin's aunt and his cousins" [wiki: benjamin-bunny]
+- （推論）第五篇靠一隻林鼠接上：在 ③ 救過小兔子的 Thomasina，有了自己的故事 ｜ "she was called Thomasina Tittlemouse" [wiki: thomasina-tittlemouse]
+- （推論）第六篇靠兔子家族接上：小女孩 Lucie 下山時最先遇到 Peter 和 Benjamin ｜ "the very first that they met were Peter Rabbit and Benjamin Bunny!" [wiki: mrs-tiggy-winkle]
+- 邊讀故事邊學英文：原句裡的 cousin、naughty、sack、resourceful、hedgehog ｜ "nearly tumbled upon the top of his Cousin Peter." [wiki: cousin]
+mood: warm [wiki: benjamin-family-rabbit-hole]
+type: series
 story: all

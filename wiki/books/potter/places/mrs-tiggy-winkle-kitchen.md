@@ -11,10 +11,10 @@ sources: [mrs-tiggy-winkle]
 - 外面有用蕨類莖做的晾衣架、燈心草編的繩子和一堆小衣夾。[src: mrs-tiggy-winkle ¶16]
 - 有一扇直接通進山裡的門。[src: mrs-tiggy-winkle ¶17]
 - 門裡是乾淨的廚房，石板地、木樑，天花板很低，鍋碗瓢盆都很小。[src: mrs-tiggy-winkle ¶20]
-- 裡面有熨衣服的熱熱焦焦味道（原文 hot singey smell）。[src: mrs-tiggy-winkle ¶21]
+- 裡面有熱熱焦焦的味道（原文 hot singey smell），桌邊有人拿著熨斗。[src: mrs-tiggy-winkle ¶21]
 - 有火爐、長椅和晾衣架。[src: mrs-tiggy-winkle ¶28] [src: mrs-tiggy-winkle ¶50]
 - 離開時鎖門，鑰匙藏在門檻下。[src: mrs-tiggy-winkle ¶52]
-- 敘述者說這扇門在叫 Cat Bells 的山背後。[src: mrs-tiggy-winkle ¶62]
+- （推論）敘述者說看過叫 Cat Bells 的山背後那扇門；那扇門應該就是 ¶17 的門，所以這座山可能叫 Cat Bells。原文沒有直接說。[src: mrs-tiggy-winkle ¶17] [src: mrs-tiggy-winkle ¶62]
 
 ## 氛圍判斷（推論）
 - （推論）溫暖、乾淨：原文寫 a nice clean kitchen、a nice hot singey smell。[src: mrs-tiggy-winkle ¶20-21]

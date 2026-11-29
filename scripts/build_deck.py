@@ -75,7 +75,7 @@ TREE = ('<svg class="tree" viewBox="0 0 300 372" role="img" aria-label="家族�
  '<g fill="none" stroke="currentColor" stroke-width="1.2">'
  '<rect x="15" y="22" width="120" height="38" rx="6"/><rect x="150" y="22" width="146" height="52" rx="6"/>'
  '<rect x="15" y="122" width="130" height="58" rx="6"/><rect x="175" y="130" width="110" height="40" rx="6"/>'
- '<rect x="85" y="248" width="130" height="40" rx="6"/><rect x="70" y="318" width="150" height="42" rx="6"/><path d="M220 339H232" stroke-dasharray="3 3"/>'
+ '<rect x="85" y="248" width="130" height="40" rx="6"/><path d="M40 292V182" stroke-dasharray="3 3"/><rect x="70" y="318" width="150" height="42" rx="6"/><path d="M220 339H232" stroke-dasharray="3 3"/>'
  '<path d="M75 60V122" marker-end="url(#tr-ar)"/><path d="M225 74V130" marker-end="url(#tr-ar)"/><path d="M145 150H175" />'
  '<path d="M80 180V214H230V170"/><path d="M150 214V248" marker-end="url(#tr-ar)"/><path d="M145 318V288" marker-end="url(#tr-ar)"/></g>'
  '<g fill="var(--ink)" text-anchor="middle" font-size="11">'
@@ -87,14 +87,14 @@ TREE = ('<svg class="tree" viewBox="0 0 300 372" role="img" aria-label="家族�
  '<text x="150" y="208" font-size="10">Benjamin 娶了 Flopsy</text>'
  '<text x="150" y="265" font-weight="700">Flopsy Bunnies</text><text x="150" y="280" font-size="10">他們的孩子們</text>'
  '<text x="145" y="335" font-weight="700" font-size="10.5">Thomasina Tittlemouse</text><text x="145" y="351" font-size="10">林鼠</text><text x="235" y="336" text-anchor="start" font-size="9">＝⑤ 主角</text><text x="235" y="350" text-anchor="start" font-size="8.5" fill="var(--muted)">（推論同一隻）</text>'
- '<text x="158" y="306" text-anchor="start" font-size="9">第三篇咬破麻袋救了他們</text></g></svg>')
+ '<text x="158" y="306" text-anchor="start" font-size="9">第三篇咬破麻袋救了他們</text><text x="4" y="304" text-anchor="start" font-size="8.5">⑥ 裡也有</text><text x="4" y="317" text-anchor="start" font-size="8.5">Peter、Benjamin</text><text x="4" y="330" text-anchor="start" font-size="8" fill="var(--muted)">（推論同一隻）</text></g></svg>')
 
-STORY = ('<svg class="tree" viewBox="0 0 320 390" role="img" aria-label="五篇故事線">'
+STORY = ('<svg class="tree" viewBox="0 0 320 390" role="img" aria-label="六篇故事線">'
  '<defs><marker id="st-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>'
  '<g fill="none" stroke="currentColor" stroke-width="1.4">'
  '<rect x="15" y="24" width="170" height="52" rx="7"/><rect x="15" y="104" width="170" height="52" rx="7"/>'
  '<rect x="15" y="209" width="170" height="52" rx="7"/><rect x="15" y="294" width="170" height="52" rx="7"/>'
- '<rect x="205" y="209" width="110" height="52" rx="7" stroke-dasharray="5 4"/>'
+ '<rect x="205" y="209" width="110" height="52" rx="7" stroke-dasharray="5 4"/><rect x="205" y="330" width="110" height="52" rx="7" stroke-dasharray="5 4"/>'
  '<path d="M100 76V104" marker-end="url(#st-ar)"/><path d="M100 156V209" stroke-dasharray="4 3"/><path d="M100 261V294" stroke-dasharray="4 3"/>'
  '<path d="M185 235H205" stroke-dasharray="4 3"/><path d="M10 180H192" stroke-width=".8" stroke-dasharray="2 4"/></g>'
  '<g fill="var(--ink)" text-anchor="middle">'
@@ -108,22 +108,22 @@ STORY = ('<svg class="tree" viewBox="0 0 320 390" role="img" aria-label="五篇�
  '<text x="260" y="203" font-size="9.5" fill="var(--muted)">和前面沒有劇情先後</text>'
  '<text x="108" y="94" text-anchor="start" font-size="9.5" fill="var(--muted)">（推論）接著發生</text>'
  '<text x="108" y="281" text-anchor="start" font-size="9.5" fill="var(--muted)">③④ 誰先原文沒說</text>'
- '<text x="260" y="280" font-size="10">③ 裡救小兔子的林鼠</text><text x="260" y="295" font-size="10">當了 ⑤ 的主角</text><text x="260" y="310" font-size="10" fill="var(--muted)">（推論同一隻）</text>'
+ '<text x="260" y="280" font-size="10">③ 裡救小兔子的林鼠</text><text x="260" y="295" font-size="10">當了 ⑤ 的主角</text><text x="260" y="310" font-size="10" fill="var(--muted)">（推論同一隻）</text><text x="260" y="352" font-size="11" font-weight="700">⑥ Tiggy-winkle</text><text x="260" y="370" font-size="10.5">Lucie 找手帕</text>'
  '</g></svg>')
 WIKIMAP = ('<svg class="tree" viewBox="0 0 300 380" role="img" aria-label="有沒有 Wiki 的差別">'
  '<defs><marker id="wm-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>'
  '<g fill="var(--ink)" font-size="11.5" font-weight="700"><text x="9" y="18">沒有 Wiki</text><text x="9" y="148">有了 Wiki</text></g>'
- + "".join(f'<rect x="{x}" y="28" width="50" height="34" rx="5" fill="none" stroke="var(--muted)" stroke-width="1.2"/><text x="{x+25}" y="44" text-anchor="middle" font-size="11" font-weight="700" fill="var(--muted)">{n}</text><text x="{x+25}" y="57" text-anchor="middle" font-size="9" fill="var(--muted)">原文</text>' for x, n in zip((9,67,125,183,241), "①②③④⑤"))
- + '<text x="150" y="80" text-anchor="middle" font-size="10.5" fill="var(--muted)">五篇各讀各的，看不出關聯</text>'
+ + "".join(f'<rect x="{x}" y="28" width="44" height="34" rx="5" fill="none" stroke="var(--muted)" stroke-width="1.2"/><text x="{x+22}" y="44" text-anchor="middle" font-size="11" font-weight="700" fill="var(--muted)">{n}</text><text x="{x+22}" y="57" text-anchor="middle" font-size="9" fill="var(--muted)">原文</text>' for x, n in zip((6,54,102,150,198,246), "①②③④⑤⑥"))
+ + '<text x="150" y="80" text-anchor="middle" font-size="10.5" fill="var(--muted)">六篇各讀各的，看不出關聯</text>'
  '<path d="M150 88V126" stroke="currentColor" stroke-width="2" marker-end="url(#wm-ar)"/><text x="160" y="112" font-size="10" fill="var(--accent)" font-weight="700">ingest＋整合</text>'
  '<g stroke="currentColor" stroke-width="1" opacity=".75">'
- + "".join(f'<path d="M{hx} 228L{sx} 312"/>' for hx, sx in [(60,34),(60,92),(60,150),(60,208),(150,34),(150,92),(150,150),(150,208),(250,150),(250,266)])
+ + "".join(f'<path d="M{hx} 228L{sx} 312"/>' for hx, sx in [(60,28),(60,76),(60,124),(60,172),(60,268),(150,28),(150,76),(150,124),(150,172),(250,124),(250,220)])
  + '<path d="M150 184L60 204M150 184V204M150 184L250 204"/></g>'
  '<rect x="70" y="158" width="160" height="26" rx="13" fill="var(--paper2)" stroke="var(--accent)" stroke-width="1.6"/><text x="150" y="175" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--accent)">整合答案（query 頁）</text>'
  + "".join(f'<rect x="{x-40}" y="204" width="80" height="24" rx="12" fill="var(--paper)" stroke="currentColor" stroke-width="1.4"/><text x="{x}" y="220" text-anchor="middle" font-size="10" font-weight="700" fill="var(--ink)">{lab}</text>' for x, lab in [(60,"Peter 角色頁"),(150,"cousin 單字頁"),(250,"Thomasina 頁")])
- + "".join(f'<rect x="{x}" y="312" width="50" height="34" rx="5" fill="var(--paper)" stroke="currentColor" stroke-width="1.4"/><text x="{x+25}" y="333" text-anchor="middle" font-size="11" font-weight="700" fill="var(--ink)">{n}</text>' for x, n in zip((9,67,125,183,241), "①②③④⑤"))
+ + "".join(f'<rect x="{x}" y="312" width="44" height="34" rx="5" fill="var(--paper)" stroke="currentColor" stroke-width="1.4"/><text x="{x+22}" y="333" text-anchor="middle" font-size="11" font-weight="700" fill="var(--ink)">{n}</text>' for x, n in zip((6,54,102,150,198,246), "①②③④⑤⑥"))
  + '<text x="150" y="368" text-anchor="middle" font-size="10" fill="var(--muted)">每條線＝Wiki 頁之間的連結（舉 3 頁為例）</text></svg>')
-STORIES_ORDER = [("peter-rabbit","① Peter Rabbit"),("benjamin-bunny","② Benjamin Bunny"),("flopsy-bunnies","③ Flopsy Bunnies"),("mr-tod","④ Mr. Tod"),("mrs-tittlemouse","⑤ Mrs. Tittlemouse")]
+STORIES_ORDER = [("peter-rabbit","① Peter Rabbit"),("benjamin-bunny","② Benjamin Bunny"),("flopsy-bunnies","③ Flopsy Bunnies"),("mr-tod","④ Mr. Tod"),("mrs-tittlemouse","⑤ Mrs. Tittlemouse"),("mrs-tiggy-winkle","⑥ Mrs. Tiggy-winkle")]
 def storybar(lit, n, total):
     if lit is None: return ""
     on = {s for s, _ in STORIES_ORDER} if "all" in lit else set(lit)
@@ -155,9 +155,9 @@ for n, f in enumerate(files, 1):
     elif typ == "map":
         left = f'<figure class="mapfig"><div class="mapwrap">{MAP}</div><figcaption>地點名稱都來自 wiki；位置為示意，原文未描述相對位置</figcaption></figure>'
     elif typ == "storyline":
-        left = f'<figure class="mapfig"><div class="mapwrap">{STORY}</div><figcaption>實線：① → ② 劇情相接（推論）；虛線：先後原文沒說；⑤ 不在時間線上</figcaption></figure>'
+        left = f'<figure class="mapfig"><div class="mapwrap">{STORY}</div><figcaption>實線：① → ② 劇情相接（推論）；虛線：先後原文沒說；⑤⑥ 不在時間線上</figcaption></figure>'
     elif typ == "wikimap":
-        left = f'<figure class="mapfig"><div class="mapwrap">{WIKIMAP}</div><figcaption>上：原始的 5 篇原文　下：Wiki 把它們連起來</figcaption></figure>'
+        left = f'<figure class="mapfig"><div class="mapwrap">{WIKIMAP}</div><figcaption>上：原始的 6 篇原文　下：Wiki 把它們連起來</figcaption></figure>'
     elif typ == "tree":
         left = f'<figure class="mapfig"><div class="mapwrap">{TREE}</div><figcaption>關係依 wiki 角色頁的親屬連結；標（推論）的是原文沒直接寫的</figcaption></figure>'
     else:

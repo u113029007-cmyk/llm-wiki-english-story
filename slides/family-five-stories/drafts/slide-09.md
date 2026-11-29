@@ -1,8 +1,8 @@
-# 讀完五篇才看得出來①：一個家族
-- Peter 和 Benjamin 是 cousin（表或堂，原文沒說） ｜ "he had heard about cats from his cousin, little Benjamin Bunny." [wiki: family-five-stories]
-- Peter 是 Benjamin 爸爸的 nephew（姪子/外甥） ｜ "Then he took out his nephew Peter." [wiki: benjamin-bunny]
-- Benjamin 長大後娶了 Flopsy ｜ "When Benjamin Bunny grew up, he married his Cousin Flopsy." [wiki: family-five-stories]
-- （推論）③ 救了孩子的林鼠，就是 ⑤ 的主角 ｜ "she was called Thomasina Tittlemouse, a wood mouse with a long tail." [wiki: family-five-stories]
-mood: warm [wiki: benjamin-family-rabbit-hole]
-type: tree
-story: all
+# ⑥ The Tale of Mrs. Tiggy-Winkle：山裡的洗衣婦
+- 小女孩 Lucie 老是弄丟手帕 ｜ "she was always losing her pocket-handkerchiefs!" [wiki: mrs-tiggy-winkle]
+- 她爬上山，找到一扇通進山裡的門 ｜ "a door! straight into the hill; and inside it someone was singing" [wiki: mrs-tiggy-winkle]
+- 門裡的人說自己是很棒的漿洗工 ｜ "I'm an excellent clear-starcher!" [wiki: mrs-tiggy-winkle]
+- 最後才知道她是一隻刺蝟 ｜ "Why! Mrs. Tiggy-winkle was nothing but a Hedgehog." [wiki: mrs-tiggy-winkle]
+img: illustration-143.jpg
+mood: warm [wiki: mrs-tiggy-winkle-kitchen]
+story: mrs-tiggy-winkle

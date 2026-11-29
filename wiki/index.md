@@ -11,7 +11,7 @@ type: index
 - [[potter-overview]]：故事集總覽
 
 ### 跨篇整理（query）
-- [[family-five-stories]]：一個家族，五個故事（家族三代、長大前後、危險在哪裡）
+- [[family-five-stories]]：一個家族，六個故事（家族三代、長大前後、危險在哪裡、第五和第六篇怎麼接上）
 
 ### 故事
 - [[peter-rabbit]]：The Tale of Peter Rabbit，Peter 偷跑進 Mr. McGregor 的花園

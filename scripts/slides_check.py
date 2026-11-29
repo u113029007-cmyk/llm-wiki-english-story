@@ -23,7 +23,7 @@ for f in files:
     if not re.match(r"^# \S", t): fails.append(f"{name}: 沒有標題")
     bullets = [l for l in t.splitlines() if l.startswith("- ")]
     content = typ in ("content", "map", "series", "tree", "storyline")
-    limit = 4 if typ in ("content", "map", "tree") else 5
+    limit = 4 if typ in ("content", "map", "tree") else (6 if typ == "storyline" else 5)  # 2026-11-29：第六篇加入，故事線一篇一條
     if len(bullets) > limit: fails.append(f"{name}: 條列 {len(bullets)} 條，超過 {limit} 條")
     if content:
         for b in bullets:

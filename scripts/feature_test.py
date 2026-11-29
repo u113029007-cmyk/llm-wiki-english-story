@@ -9,9 +9,15 @@ with sync_playwright() as p:
     pg.click(".toc li:nth-child(9)"); pg.wait_for_timeout(1000); res["目錄跳頁到第9頁"]=pg.evaluate("i")==8
     pg.click("text=隱藏中文"); pg.wait_for_timeout(300); res["隱藏中文"]=pg.evaluate("document.body.classList.contains('no-zh')")
     pg.screenshot(path="feat_nozh.png"); pg.click("text=顯示中文")
-    q="document.querySelector('.slide.active .expand').parentElement.querySelector('.entext').textContent"
-    before=pg.evaluate(q); pg.click(".slide.active .expand"); pg.wait_for_timeout(300); after=pg.evaluate(q); res["展開完整句"]=len(after)>len(before) and "..." not in after; res["完整句內容"]=after
+    # 2026-11-29：不再寫死頁碼，自己找第一個有展開按鈕的頁、第一個有測驗答案的頁（第六篇加入後頁碼移動）
+    ke=pg.evaluate("[...S].findIndex(s=>s.querySelector('.expand'))")
+    if ke < 0:
+        res["展開完整句"]="略過（這份簡報沒有用 ... 縮短的英文）"
+    else:
+        pg.evaluate(f"go({ke})"); pg.wait_for_timeout(1000)
+        q="document.querySelector('.slide.active .expand').parentElement.querySelector('.entext').textContent"
+        before=pg.evaluate(q); pg.click(".slide.active .expand"); pg.wait_for_timeout(300); after=pg.evaluate(q); res["展開完整句"]=len(after)>len(before) and "..." not in after; res["完整句內容"]=after
     pg.click("text=A+"); res["字體放大"]=pg.evaluate("getComputedStyle(document.documentElement).getPropertyValue('--fs').trim()")
-    pg.evaluate("go(15)"); pg.wait_for_timeout(1000); pg.click(".slide.active .reveal >> nth=0"); res["翻開答案"]=pg.evaluate("S[15].querySelector('.a').classList.contains('shown')")
+    kq=pg.evaluate("[...S].findIndex(s=>s.querySelector('.reveal'))"); pg.evaluate(f"go({kq})"); pg.wait_for_timeout(1000); pg.click(".slide.active .reveal >> nth=0"); res["翻開答案"]=pg.evaluate(f"S[{kq}].querySelector('.a').classList.contains('shown')")
     pg.screenshot(path="feat_quiz.png"); b.close()
 for k,v in res.items(): print(k, v)

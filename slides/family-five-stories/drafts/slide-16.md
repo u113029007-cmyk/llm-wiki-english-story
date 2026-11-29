@@ -1,9 +1,9 @@
-# 小測驗②：英文單字
-- Q1：Peter 不聽話，「調皮的」英文是？ → naughty [wiki: naughty]
-- Q2：Peter 和 Benjamin 的關係，英文是？ → cousin [wiki: cousin]
-- Q3：小兔子被裝進「麻袋」，英文是？ → sack [wiki: sack]
-- Q4：林鼠很「足智多謀」，英文是？ → resourceful [wiki: resourceful]
-- Q5：小兔子被關進「烤爐」，英文是？ → oven [wiki: oven]
+# 單字複習
+- cousin 表（堂）兄弟姊妹："he married his Cousin Flopsy." [wiki: cousin]
+- naughty 調皮的："But Peter, who was very naughty" [wiki: naughty]
+- sack 麻袋："Mr. McGregor tied up the sack and left it on the wall." [wiki: sack]
+- resourceful 足智多謀的："But Mrs. Tittlemouse was a resourceful person." [wiki: resourceful]
+- hedgehog 刺蝟："Why! Mrs. Tiggy-winkle was nothing but a Hedgehog." [wiki: hedgehog]
 mood: bright [wiki: fir-tree-rabbit-hole]
-type: quiz
+type: vocab
 story: all

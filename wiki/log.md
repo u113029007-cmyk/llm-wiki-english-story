@@ -193,3 +193,24 @@ type: log
 - 依新規則寫：故事頁每條附原文、其他頁引用的段落都寫進故事頁。
 - lint 第 1 輪全過（84 頁、1276 個出處、502 個英文引句）。
 - 自我重讀修正 3 處：(1) pinny 的中文解釋原本加了「pinafore 的口語說法」，是外部知識，刪除；(2) stile 的解釋簡化成翻譯；(3) sources.md 狀態欄 mrs-tittlemouse 還寫「第 5 篇候選」，改成已 ingest。第 (3) 和 AGENTS.md 進度沒更新是同一類：狀態寫在檔案裡，沒有關卡檢查。
+
+## [2026-11-29] query | 整合頁加入第六篇（第二次執行，階段二第 1 步）
+- family-five-stories 標題改「一個家族，六個故事」（檔名不改，避免簡報網址與連結失效）；答案摘要加第六篇；新增「第六篇怎麼接上」一節，跨篇認定都標（推論）；寫明第六篇沒有危險、和其他篇的先後原文沒說。
+- slides/family-five-stories/sources.md：篇章加 mrs-tiggy-winkle，目標表加相關 wiki 頁。
+- lint 第 1 輪全過（84 頁、1305 個出處、509 個英文引句）。
+
+## [2026-11-29] review | 審查 5（Wiki：第 6 篇＋今天補的原文）→ 退回階段一修正
+- Joanna 另開新對話執行 reviews/review-prompt-5.md，報告 reviews/review-5.md。範圍：第 6 篇新頁 11 頁逐條、相關舊頁 7 頁、5 篇舊故事頁約 277 條「原文：」全數比對。
+- 結果：28 個問題（高 0、中 11、低 17）；類型：忠實度 10、推論未標 8、中英不一致 3、不一致 2、缺連結 3、缺頁 2；外部知識 0。19 項在第 6 篇相關頁，9 項在舊頁。
+- 最常見的仍是「跨篇、跨段認定沒標推論」（old Mrs. Rabbit、獻詞的 Lucie、the stile、that door，以及 benjamin-bunny、flopsy-bunnies 舊的連結段落）。這類錯目前只有新對話審查抓得到，記為下一個「檢查往前移」的候選。
+- 審查者自述：寫完報告後執行了一次 git status（只讀），違反「不要執行 git」的指示；未改動任何檔案。照實記錄。
+- Joanna 決定：(1) 同一篇同名不用標推論，同一篇用不同說法認定為同一個要標 → 寫進 AGENTS.md 第 4 節；(2) 第六篇不用「主角」標籤，Mrs. Tiggy-winkle、Lucie 都列主要角色，總覽與整合頁改成「篇名是 Mrs. Tiggy-winkle，故事從 Lucie 弄丟手帕開始」；(3) 第 1 到 26 項全修；第 27 項（Cat Bells 那座山的地點頁）、第 28 項（Sally Henny-penny、Cock Robin 角色頁）決定不建，故事頁已有段落與原文，之後期末專案需要再建。
+- 修正 51 處，涉及 AGENTS.md、6 篇故事頁、peter、benjamin-bunny-character、mrs-rabbit、lucie、little-town、mrs-tiggy-winkle-kitchen、potter-overview、family-five-stories、4 個單字頁。
+- lint：修正後第 1 輪全過（84 頁、1326 個出處、519 個英文引句）。
+
+## [2026-11-29] query | 簡報第 4 版：加入第六篇（19 頁）
+- 大綱 Joanna 確認（22:52）。新增第 9 頁（第六篇）、第 13 頁（第五、六篇怎麼接上）；危險頁標「前五篇」並加一句第六篇沒有危險；單字 oven 換 hedgehog；測驗各換一題。
+- 規格調整：故事線頁上限 5 → 6 條（topic-slides.md、slides_check.py）。
+- 發現：故事線圖、家族樹、Wiki 前後對照圖是寫死在 build_deck.py 的 SVG，不是從 Wiki 讀出來，圖上的字也沒有任何檢查（規格寫「只畫 wiki 角色頁有寫的親屬連結」，實作不符）。這次手動改圖加入第六篇；第 14 頁圖說「5 篇」也是寫死的，截圖才發現。
+- 發現：feature_test.py 寫死頁碼，且 11/23 最終版已無法執行「展開」測試，修正後未重跑。改成自動找頁。
+- 出處檢查 2 次全過；渲染檢查第 2 輪全過；功能測試全過（展開：略過）。詳見 slides/family-five-stories/report.md。

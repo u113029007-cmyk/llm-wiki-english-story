@@ -1,9 +1,9 @@
-# 讀完故事再回頭看：這個 Wiki 做了什麼
-- 把 5 篇原文拆成互相連結的頁：故事 5 頁、角色 14 頁、地點 9 頁、單字 40 頁 [wiki: index]
-- 同一個角色出現在好幾篇，都連到同一頁，例如 Peter 出現在 4 篇 [wiki: peter]
-- 單字頁把不同篇的例句放在一起，例如 cousin 有 4 篇的例句 [wiki: cousin]
-- Wiki 裡每一句英文都標出原文段落，可以回去讀整段 [wiki: sources]
-- 五篇合起來的答案存成一頁整合頁，這份簡報就是用它做的 [wiki: family-five-stories]
-mood: bright [wiki: fir-tree-rabbit-hole]
-type: wikimap
-story: all
+# 讀完六篇才看得出來③：危險與脫身（前五篇）
+- （推論）前五篇每篇都有一個麻煩，脫身方式都不同；⑥ 沒有危險，是找手帕的故事。① 花園：麻雀鼓勵後，Peter 扭身逃出 ｜ "but Peter wriggled out just in time" [wiki: family-five-stories]
+- ② 花園：靠 Benjamin 的爸爸跳下來趕走貓 ｜ "He took a tremendous jump off the top of the wall on to the top of the cat" [wiki: benjamin-bunny]
+- ③ 垃圾堆：靠足智多謀的林鼠咬破麻袋 ｜ "But Mrs. Tittlemouse was a resourceful person." [wiki: family-five-stories]
+- ④ Mr. Tod 的家：靠長大的 Peter 和 Benjamin ｜ "while I watch at the door." [wiki: family-five-stories]
+- ⑤ 林鼠自己的家：被弄得一團亂，靠大掃除收拾 ｜ "began a spring cleaning which lasted a fortnight." [wiki: mrs-tittlemouse]
+mood: bright [wiki: the-wood]
+type: series
+story: peter-rabbit, benjamin-bunny, flopsy-bunnies, mr-tod, mrs-tittlemouse

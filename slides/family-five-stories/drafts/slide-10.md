@@ -1,8 +1,8 @@
-# 讀完五篇才看得出來②：他們長大了
-- Peter：① 小時候很調皮 ｜ "But Peter, who was very naughty" [wiki: family-five-stories]
-- Peter：③ 長大後開了自己的苗圃 ｜ "Flopsy's brother, Peter Rabbit, who kept a nursery garden." [wiki: family-five-stories]
-- Benjamin：② 小時候在花園裡很自在 ｜ "Benjamin, on the contrary, was perfectly at home" [wiki: family-five-stories]
-- Benjamin：④ 長大後進屋救孩子時很緊張（推論：和小時候相反） ｜ "Benjamin Bunny picked his way to the oven nervously" [wiki: family-five-stories]
-img: illustration-521.jpg
+# 讀完六篇才看得出來①：一個家族
+- Peter 和 Benjamin 是 cousin（表或堂，原文沒說） ｜ "he had heard about cats from his cousin, little Benjamin Bunny." [wiki: family-five-stories]
+- Peter 是 Benjamin 爸爸的 nephew（姪子/外甥） ｜ "Then he took out his nephew Peter." [wiki: benjamin-bunny]
+- Benjamin 長大後娶了 Flopsy ｜ "When Benjamin Bunny grew up, he married his Cousin Flopsy." [wiki: family-five-stories]
+- （推論）③ 救了孩子的林鼠，就是 ⑤ 的主角 ｜ "she was called Thomasina Tittlemouse, a wood mouse with a long tail." [wiki: family-five-stories]
 mood: warm [wiki: benjamin-family-rabbit-hole]
-story: peter-rabbit, benjamin-bunny, flopsy-bunnies, mr-tod
+type: tree
+story: all

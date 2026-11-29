@@ -1,20 +1,22 @@
 ---
 type: query
 book: potter
-sources: [peter-rabbit, benjamin-bunny, flopsy-bunnies, mr-tod, mrs-tittlemouse]
-question: 五篇故事整合起來在說什麼？彼此怎麼連結？
+sources: [peter-rabbit, benjamin-bunny, flopsy-bunnies, mr-tod, mrs-tittlemouse, mrs-tiggy-winkle]
+question: 六篇故事整合起來在說什麼？彼此怎麼連結？
 ---
-# 跨篇整理：一個家族，五個故事
+# 跨篇整理：一個家族，六個故事
 
 ## 問題
-- 這一頁回答：五篇合起來，主線是什麼、角色怎麼連、危險發生在哪裡。只用 wiki 已有頁面的內容，原文引句都可在 raw/ 對到段落。[src: peter-rabbit ¶1] [src: mrs-tittlemouse ¶2]
+- 這一頁回答：六篇合起來，主線是什麼、角色怎麼連、危險發生在哪裡。只用 wiki 已有頁面的內容，原文引句都可在 raw/ 對到段落。[src: peter-rabbit ¶1] [src: mrs-tittlemouse ¶2]
 
 ## 答案摘要
 - 前四篇由同一個兔子家族串起來：Peter 一家和表親 Benjamin 一家，從小孩寫到成家、有下一代。[src: peter-rabbit ¶1] [src: peter-rabbit ¶27] [src: flopsy-bunnies ¶5] [src: mr-tod ¶12]
 - 第五篇的主角是林鼠 Mrs. Tittlemouse，（推論）她和第三篇救小兔子的 Thomasina Tittlemouse 是同一隻，這是第五篇接上家族故事的唯一一條線。[src: flopsy-bunnies ¶14] [src: mrs-tittlemouse ¶2] [src: mrs-tittlemouse ¶53]
 - 每篇都有一次危險，地點從花園、垃圾堆，移到 Mr. Tod 的家；脫身方式每篇不同，不是每次都靠別人救。[src: peter-rabbit ¶18] [src: benjamin-bunny ¶49] [src: flopsy-bunnies ¶30] [src: mr-tod ¶150]
 - 篇章的先後：（推論）① 和 ② 劇情相接（衣服掛在稻草人上，第二篇去拿回來）；③ 從 Benjamin 長大後寫起；③ 和 ④ 誰先誰後原文沒說，兩篇的小兔子數量也不同（6 隻、7 隻）；⑤ 和前四篇沒有劇情先後。[src: peter-rabbit ¶31] [src: benjamin-bunny ¶17] [src: flopsy-bunnies ¶5] [src: flopsy-bunnies ¶23] [src: mr-tod ¶32]
-- 篇章：[[peter-rabbit]]、[[benjamin-bunny]]、[[flopsy-bunnies]]、[[mr-tod]]、[[mrs-tittlemouse]]
+- 第六篇從住在 Little-town 農場的小女孩 Lucie 弄丟手帕開始，（推論）靠 Peter、Benjamin 和 old Mrs. Rabbit 的紅手帕接上家族；這篇沒有危險，是找手帕的故事。[src: mrs-tiggy-winkle ¶2] [src: mrs-tiggy-winkle ¶38] [src: mrs-tiggy-winkle ¶54]
+- 篇章的先後（第六篇）：第六篇和其他五篇誰先誰後，原文沒說。[src: mrs-tiggy-winkle ¶54]
+- 篇章：[[peter-rabbit]]、[[benjamin-bunny]]、[[flopsy-bunnies]]、[[mr-tod]]、[[mrs-tittlemouse]]、[[mrs-tiggy-winkle]]
 
 ## 家族三代
 | 輩分 | 角色 | 原文怎麼說他們的關係 | 出現篇章 |
@@ -78,3 +80,21 @@ question: 五篇故事整合起來在說什麼？彼此怎麼連結？
   - 原文："Once upon a time there was a wood mouse, and her name was Mrs. Tittlemouse." [src: mrs-tittlemouse ¶2]
 - （推論）兩篇是同一隻老鼠；原文沒有直接說。第五篇（推論）沒有兔子出場，所以它和家族主線只靠她連起來。[src: mrs-tittlemouse ¶53] [src: flopsy-bunnies ¶14]
 - 其他角色：[[thomasina-tittlemouse]]
+
+## 第六篇怎麼接上
+- 第六篇篇名是 Mrs. Tiggy-winkle，故事從小女孩 Lucie 弄丟手帕開始，在 Little-town 農場和後山 Mrs. Tiggy-winkle 的家。[src: mrs-tiggy-winkle ¶2] [src: mrs-tiggy-winkle ¶24]
+  - 原文："there was a little girl called Lucie, who lived at a farm called Little-town." [src: mrs-tiggy-winkle ¶2]
+- Mrs. Tiggy-winkle 晾的衣服裡有 Peter Rabbit 縮水的藍外套；第一篇 Peter 的外套也是藍的。[src: mrs-tiggy-winkle ¶49] [src: peter-rabbit ¶16]
+  - 原文："a very much shrunk blue jacket belonging to Peter Rabbit" [src: mrs-tiggy-winkle ¶49]
+  - 原文："It was a blue jacket with brass buttons, quite new." [src: peter-rabbit ¶16]
+- 下山時最先遇到 Peter Rabbit 和 Benjamin Bunny。[src: mrs-tiggy-winkle ¶54]
+  - 原文："the very first that they met were Peter Rabbit and Benjamin Bunny!" [src: mrs-tiggy-winkle ¶54]
+- （推論）這兩隻就是前面幾篇的 Peter 和 Benjamin：名字相同，Peter 也有藍外套，第二篇外套淋雨後縮水；原文沒有直接說。[src: mrs-tiggy-winkle ¶49] [src: mrs-tiggy-winkle ¶54] [src: peter-rabbit ¶16]
+- old Mrs. Rabbit 有一條洋蔥味很重的紅手帕送洗。[src: mrs-tiggy-winkle ¶38]
+  - 原文："that one belongs to old Mrs. Rabbit; and it did so smell of onions!" [src: mrs-tiggy-winkle ¶38]
+- （推論）可能就是第二篇 Peter 裹著、後來拿來裝洋蔥、最後帶回家折好的紅色棉手帕；原文沒說是同一條。[src: benjamin-bunny ¶10] [src: benjamin-bunny ¶25] [src: benjamin-bunny ¶58] [src: mrs-tiggy-winkle ¶38]
+  - 原文："they should fill the pocket-handkerchief with onions" [src: benjamin-bunny ¶25]
+- 和第五篇比較：第五篇靠一隻林鼠接上，第六篇靠兔子家族的角色和衣物接上；（推論）兩篇的主要角色都不是兔子。[src: flopsy-bunnies ¶14] [src: mrs-tittlemouse ¶2] [src: mrs-tiggy-winkle ¶2] [src: mrs-tiggy-winkle ¶54]
+- 這篇沒有被追、被抓的危險：Lucie 弄丟手帕，最後拿回來。[src: mrs-tiggy-winkle ¶3] [src: mrs-tiggy-winkle ¶51]
+  - 原文："she was always losing her pocket-handkerchiefs!" [src: mrs-tiggy-winkle ¶2]
+- 其他角色：[[lucie]]、[[mrs-tiggy-winkle-character]]、[[peter]]、[[benjamin-bunny-character]]、[[mrs-rabbit]]
