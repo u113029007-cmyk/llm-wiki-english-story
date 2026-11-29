@@ -11,6 +11,8 @@ for f in sorted((SD / "drafts").glob("slide-*.md")):
     t = f.read_text(encoding="utf-8")
     exp.append((re.search(r"^# (.+)$", t, re.M).group(1).strip(), [clean(l) for l in t.splitlines() if l.startswith("- ")]))
 fails = []
+# 圈號有的頁面用 CSS 畫成數字（11/30），比對前兩邊都把圈號換成數字
+def DIG(s): return re.sub("[\u2460-\u2473]", lambda m: str(ord(m.group(0)) - 0x245F), s)
 with sync_playwright() as p:
     b = p.chromium.launch(); pg = b.new_page(viewport={"width": 1600, "height": 900})
     pg.goto((SD / "deck.html").resolve().as_uri()); pg.wait_for_timeout(1500)
@@ -31,7 +33,7 @@ with sync_playwright() as p:
         if info["h2"] != title: fails.append(f"第 {k+1} 頁標題與稿件不同")
         if [l["d"] for l in info["lis"]] != bl: fails.append(f"第 {k+1} 頁條列與稿件不同")
         for l in info["lis"]:
-            vis = re.sub(r"翻開答案|展開|收合|\s", "", l["t"]); want = re.sub(r"\s", "", l["d"])
+            vis = re.sub(r"翻開答案|展開|收合|\s", "", DIG(l["t"])); want = re.sub(r"\s", "", DIG(l["d"]))
             if vis != want: fails.append(f"第 {k+1} 頁畫面文字被改動：{l['d'][:30]}")
     b.close()
 print(json.dumps({"pages": len(exp), "fails": fails}, ensure_ascii=False, indent=1))

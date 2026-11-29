@@ -12,6 +12,10 @@ STORIES = [s.strip() for s in _st.group(1).split(",")] if _st else [topic]
 rows = {f: (int(a), int(b), s) for f, s, a, b in re.findall(r"^\| (illustration-\d+\.jpg) \| ([\w-]+) \| ¶(\d+) \| ¶(\d+) \|", (ROOT / "raw/assets/potter/images.md").read_text(encoding="utf-8"), re.M) if s in STORIES}
 (SD / "img").mkdir(exist_ok=True)
 E = html.escape
+# 圈號用 CSS 畫，不靠字型：圈號後面接英文時，瀏覽器會換一套字型，④ 變得特別大（2026-11-30 改）
+CN = re.compile("[\u2460-\u2473]")
+def ZH(s):
+    return CN.sub(lambda m: f'<span class="cn">{ord(m.group(0)) - 0x245F}</span>', E(s))
 QRE = re.compile(r"[\"“]([^\"“”]+)[\"”]")
 
 def clean(b):
@@ -38,7 +42,7 @@ def render_bullet(txt, typ, i, page=None):
     if m and typ in ("content", "map", "series", "tree", "storyline"):
         zh, en = m.groups(); full = full_sentence(en, page) if "..." in en else None
         btn = (f'<button class="expand" data-full="{E(full)}" data-short="{E(en)}" onclick="toggleFull(this,event)">展開</button>' if full else "")
-        return (f'<li class="pair" data-text="{E(txt)}"><span class="zh">{E(zh)}</span><span class="sep"> ｜ </span>'
+        return (f'<li class="pair" data-text="{E(txt)}"><span class="zh">{ZH(zh)}</span><span class="sep"> ｜ </span>'
                 f'<span class="en">"<span class="entext">{bold_vocab(E(en))}</span>"</span>{btn}</li>')
     m = re.match(r"^(Q\d+)：(.+?) → (.+)$", txt)
     if typ == "quiz" and m:
@@ -48,7 +52,7 @@ def render_bullet(txt, typ, i, page=None):
     m = re.match(r"^([a-z]+) ([^：]+)：[\"“](.+)[\"”]$", txt)
     if typ == "vocab" and m:
         return (f'<li class="vocab" data-text="{E(txt)}"><span class="word">{E(m.group(1))}</span>'
-                f'<span class="zh"> {E(m.group(2))}：</span><span class="eg">"{E(m.group(3))}"</span></li>')
+                f'<span class="zh"> {ZH(m.group(2))}：</span><span class="eg">"{E(m.group(3))}"</span></li>')
     if re.fullmatch(r"[\"“][^\"“”]+[\"”]", txt):
         return f'<li class="quote" data-text="{E(txt)}">{E(txt)}</li>'
     parts = QRE.split(txt)
@@ -211,6 +215,7 @@ h2{font-weight:700;font-size:clamp(16px,4.1vh,46px);line-height:1.3;margin-top:4
 ul{list-style:none;display:flex;flex-direction:column;gap:2.2vh;font-size:calc(clamp(12px,2.75vh,30px)*var(--fs,1));line-height:1.6}
 li{padding-left:1.3em;position:relative}
 li::before{content:"";position:absolute;left:.15em;top:.62em;width:.42em;height:.42em;border-radius:50% 0;background:var(--sage);transform:rotate(-20deg)}
+.cn{display:inline-flex;align-items:center;justify-content:center;width:1.05em;height:1.05em;border:.07em solid currentColor;border-radius:50%;font-size:.85em;line-height:1;vertical-align:.08em;margin-right:.1em;font-family:"Noto Sans TC",sans-serif;font-weight:500;box-sizing:border-box}
 li em,.quote,.eg{font-family:"EB Garamond",Georgia,serif;font-style:italic;color:var(--blue)}
 .quote{font-size:1.12em;border-left:2px solid var(--rule);padding-left:1em;margin-left:.2em}
 .quote::before{display:none}

@@ -42,7 +42,7 @@ def main():
     src_ids = set(re.findall(r"^\| `([\w-]+)` \|", sources_txt, re.M))
     pages = {p.stem: p for p in WIKI.rglob("*.md")}
     texts = {k: p.read_text(encoding="utf-8") for k, p in pages.items()}
-    fails = {i: [] for i in range(1, 9)}; warns = []; nq = nc = 0
+    fails = {i: [] for i in range(1, 11)}; warns = []; nq = nc = 0
 
     for name, t in texts.items():
         if name in ("log", "sources"):
@@ -144,9 +144,36 @@ def main():
         for sid, n in miss:
             fails[8].append(f"{rel}: `{sid} ¶{n}` 故事頁沒有引用這一段")
 
+    # 第 9 項：狀態一致。stories/ 有頁的篇章，sources.md 狀態要寫 ingest；寫 ingest 的篇章，stories/ 要有頁（2026-11-30 加）
+    status = dict(re.findall(r"^\|\s*`([\w-]+)`\s*\|.*\|\s*([^|]*?)\s*\|\s*$", (WIKI / "sources.md").read_text(encoding="utf-8"), re.M))
+    story_ids = {p.stem for p in pages.values() if p.is_relative_to(WIKI / "books" / "potter" / "stories")}
+    for sid in sorted(story_ids):
+        if "ingest" not in status.get(sid, ""):
+            fails[9].append(f"wiki/sources.md: `{sid}` 已有故事頁，但狀態寫「{status.get(sid, '沒有這一列')}」")
+    for sid, st in sorted(status.items()):
+        if "ingest" in st and sid not in story_ids:
+            fails[9].append(f"wiki/sources.md: `{sid}` 狀態寫 ingest，但 stories/ 沒有這一頁")
+    # 第 10 項：故事摘要依段落順序。「## 故事摘要」裡每條（標推論的除外）引用本篇的最小段落，不能比前一條小（2026-11-30 加）
+    for name, p in pages.items():
+        if not p.is_relative_to(WIKI / "books" / "potter" / "stories"):
+            continue
+        lines = texts[name].splitlines(); inside = False; last = 0; last_line = ""
+        for li, line in enumerate(lines):
+            if line.startswith("## "):
+                inside = line.startswith("## 故事摘要")
+                continue
+            if not inside or not line.startswith("- ") or line.startswith("- （推論）"):
+                continue
+            own = [n for sid, spec in CITE.findall(line) if sid == p.stem for n in paras(spec)]
+            if not own:
+                continue
+            if min(own) < last:
+                fails[10].append(f"{p.relative_to(ROOT)} 第 {li + 1} 行: ¶{min(own)} 排在 ¶{last} 那條後面 → {line[:40]}")
+            last = max(last, min(own))
     names = {1: "英文引句在所標段落找得到", 2: "出處 ID 與段落存在", 3: "連結不斷", 4: "沒有孤兒頁",
              5: "index.md 列出所有頁面", 6: "raw/ 都有版權紀錄",
-             7: "故事頁每條都有英文原句", 8: "其他頁引用的段落故事頁都有"}
+             7: "故事頁每條都有英文原句", 8: "其他頁引用的段落故事頁都有",
+             9: "sources.md 狀態和故事頁一致", 10: "故事摘要依段落順序"}
     ok = not any(fails.values())
     now = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).strftime("%Y-%m-%d %H:%M:%S")
     out = [f"# Lint 報告 {now}", "", f"結果：{'✅ 全部通過' if ok else '❌ 有失敗項目'}",

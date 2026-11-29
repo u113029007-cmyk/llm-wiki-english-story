@@ -15,9 +15,9 @@ sources: [benjamin-bunny, flopsy-bunnies, peter-rabbit]
   - 原文："For all little friends of Mr. McGregor & Peter & Benjamin" [src: flopsy-bunnies ¶1]
 - 據說吃太多萵苣會讓人想睡（原文用 soporific 這個字）。[src: flopsy-bunnies ¶2]
   - 原文："It is said that the effect of eating too much lettuce is ... soporific." [src: flopsy-bunnies ¶2]
-- 萵苣真的讓小兔子們很想睡："They certainly had a very soporific effect upon the Flopsy Bunnies!" [src: flopsy-bunnies ¶4]
 - 作者說自己吃萵苣不會想睡，但她不是兔子。[src: flopsy-bunnies ¶3]
   - 原文："I have never felt sleepy after eating lettuces; but then I am not a rabbit." [src: flopsy-bunnies ¶3]
+- 萵苣真的讓小兔子們很想睡："They certainly had a very soporific effect upon the Flopsy Bunnies!" [src: flopsy-bunnies ¶4]
 
 ### 2. Benjamin 長大成家
 - Benjamin 長大後娶了表姊/表妹（原文 cousin）Flopsy："When Benjamin Bunny grew up, he married his Cousin Flopsy." [src: flopsy-bunnies ¶5]
