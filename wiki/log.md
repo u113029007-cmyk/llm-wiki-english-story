@@ -163,3 +163,23 @@ type: log
 
 ## [2026-11-23] review | 審查 4（簡報最終版）
 - 新對話審查 16 個問題（中 5、低 11），並核對審查 3 的 26 條：22 條修好、4 條沒修完。全部修正，wiki 不用改。詳見 reviews/review-4.md、slides/family-five-stories/report.md。
+
+## [2026-11-29] fix | lint 加第 7、8 項（中英對照檢查往前移到 Wiki）
+- 起因：簡報階段三次退回 Wiki 補英文原句（簡報第 1 版、審查 2、審查 3 補 mrs-tittlemouse ¶61）。11/23 的修正把「每條中英對照」加在 slides_check（階段二第 6 步），但源頭在 ingest：寫 Wiki 時沒規定附原句，lint 也不檢查。
+- 統計（腳本）：books/ 有出處的條列約四分之三沒有英文；角色、地點、整合頁引用的段落 83% 到 92% 故事頁也有引用。Joanna 決定：英文原句集中在故事頁，故事頁當總表。
+- AGENTS.md 第 4 節加兩條規則、stories/ 內容要求；第 7 節 lint 加第 7、8 項，AI 審查改編號 9 到 11。
+- lint.py 加第 7 項「故事頁每條都有英文原句」、第 8 項「其他頁引用的段落故事頁都有」。
+- 加規則後第一次跑：第 7 項 109 處（mr-tod 31、peter-rabbit 28、flopsy-bunnies 22、mrs-tittlemouse 22、benjamin-bunny 6），第 8 項 41 處（28 個不重複段落）；第 1 到 6 項仍全過。
+
+## [2026-11-29] fix | 依 lint 第 7、8 項補故事頁
+- 第 7 項：5 篇故事頁 109 條補「原文：」子條列，英文從 raw 該段照抄（benjamin-bunny 6、peter-rabbit 28、flopsy-bunnies 22、mrs-tittlemouse 22、mr-tod 31）。
+- 第 8 項：其他頁引用、故事頁沒有的 28 段，依段落順序寫進故事頁，每條附原文（mr-tod 19、flopsy-bunnies 4、benjamin-bunny 2、mrs-tittlemouse 2、peter-rabbit 1）。中文依原文與其他頁既有寫法，沒有新增推論。
+- lint：補完後第 1 輪全過（73 頁、1055 個出處、407 個英文引句；加規則前是 789 個出處、169 個英文引句）。報告 reports/lint-2026-11-29_222109.md。
+- 自我檢查修正 2 處：插入腳本用「條列引用的最小段落」找位置，peter-rabbit ¶20 被放到第 6 節（因為該節有一條推論引用 ¶7）、mr-tod ¶147 放在 ¶150 那條前面；手動移回依段落順序的位置。lint 抓不到「位置順序」，記為下一個可加的檢查。
+- 只改故事頁；角色、地點、整合、總覽頁沒有改。
+
+## [2026-11-29] fix | 規則檔與現況對齊
+- AGENTS.md 第 1、12 節：進度停在「第 5 篇待決定」，改成已 ingest 5 篇、簡報最終版、下一篇 mrs-tiggy-winkle；第 12 節加「每次 ingest、簡報改版後更新」。
+- AGENTS.md 第 7 節 AI 審查標題：原本寫「兔子系列 4 篇 ingest 完後」，改成「ingest 後開新對話執行」，對應首頁 graph 階段一第 7 步。
+- topic-slides.md 的 graph 補「整理成 query 頁」與「新對話審查」兩個節點和退回路線，節點權限表加「新對話審查」一列；原本只寫在完成標準與 log.md，和首頁 graph 不一致。
+- 這兩個問題都是「規則檔沒跟著改，也沒有關卡檢查」，Joanna 決定直接修正。

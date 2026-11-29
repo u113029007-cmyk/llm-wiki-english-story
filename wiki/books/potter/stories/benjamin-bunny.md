@@ -45,6 +45,8 @@ sources: [benjamin-bunny, peter-rabbit]
   - 原文："Peter fell down head first; but it was of no consequence, as the bed below was newly raked and quite soft." [src: benjamin-bunny ¶19]
 - 他們在苗床上留下很多小腳印，特別是穿木鞋的 Benjamin。[src: benjamin-bunny ¶21]
   - 原文："They left a great many odd little footmarks all over the bed, especially little Benjamin, who was wearing clogs." [src: benjamin-bunny ¶21]
+- Benjamin 說第一件事是拿回 Peter 的衣服，這樣才能用那條手帕。[src: benjamin-bunny ¶22]
+  - 原文："Little Benjamin said that the first thing to be done was to get back Peter's clothes, in order that they might be able to use the pocket-handkerchief." [src: benjamin-bunny ¶22]
 
 ### 4. 拿回衣服、裝洋蔥
 - 從稻草人身上拿回衣服；昨晚下過雨，鞋子裡有水，外套縮水了。[src: benjamin-bunny ¶23]
@@ -73,6 +75,9 @@ sources: [benjamin-bunny, peter-rabbit]
 - 籃子底下很黑，洋蔥味很可怕，把兩隻兔子都熏哭了。[src: benjamin-bunny ¶42]
   - 原文："it was quite dark, and because the smell of onions was fearful" [src: benjamin-bunny ¶42]
 - 原文只寫 "The cat"，沒有說是白貓，也沒有說是否就是第一篇池塘邊的那隻，不能推定為同一隻。[src: benjamin-bunny ¶38] [src: peter-rabbit ¶27]
+  - 原文："The cat got up and stretched herself, and came and sniffed at the basket." [src: benjamin-bunny ¶38]
+- 太陽繞到樹林後面，已經是傍晚，貓還坐在籃子上。[src: benjamin-bunny ¶43]
+  - 原文："The sun got round behind the wood, and it was quite late in the afternoon; but still the cat sat upon the basket." [src: benjamin-bunny ¶43]
 
 ### 6. 爸爸來救
 - 牆上落下灰泥，貓抬頭看到 old Mr. Benjamin Bunny 在上層梯台的牆頂上蹦跳。[src: benjamin-bunny ¶44-45]
@@ -102,7 +107,10 @@ sources: [benjamin-bunny, peter-rabbit]
 
 ## 配角（不另建頁）
 - 貓：坐在籃子上五小時，後來被鎖進溫室。[src: benjamin-bunny ¶38-41] [src: benjamin-bunny ¶51]
+  - 原文："She sat there for five hours." [src: benjamin-bunny ¶41]
+  - 原文："When old Mr. Bunny had driven the cat into the greenhouse, he locked the door." [src: benjamin-bunny ¶51]
 - 老鼠們：坐在門口嗑櫻桃核，對兩隻兔子眨眼。[src: benjamin-bunny ¶32]
+  - 原文："The mice sat on their doorsteps cracking cherrystones; they winked at Peter Rabbit and little Benjamin Bunny." [src: benjamin-bunny ¶32]
 
 ## 地點
 - 出現地點：[[mr-mcgregors-garden]]、[[the-wood]]、[[fir-tree-rabbit-hole]]
@@ -113,5 +121,11 @@ sources: [benjamin-bunny, peter-rabbit]
 
 ## 和第一篇的連結
 - 第一篇結尾 Peter 的外套和鞋子被掛成稻草人；本篇開頭 Peter 就是因此只裹著手帕。[src: benjamin-bunny ¶10] [src: benjamin-bunny ¶12] [src: peter-rabbit ¶31]
+  - 原文："Mr. McGregor hung up the little jacket and the shoes for a scarecrow to frighten the blackbirds." [src: peter-rabbit ¶31]
+  - 原文："He looked poorly, and was dressed in a red cotton pocket-handkerchief." [src: benjamin-bunny ¶10]
 - 第一篇提到爸爸被做成派；本篇說兔媽媽是寡婦。[src: benjamin-bunny ¶7] [src: peter-rabbit ¶4]
+  - 原文："he was put in a pie by Mrs. McGregor." [src: peter-rabbit ¶4]
+  - 原文："Old Mrs. Rabbit was a widow" [src: benjamin-bunny ¶7]
 - 第一篇 Peter 說從表哥/表弟 Benjamin 那裡聽說過貓；本篇兩人真的一起被貓困住。[src: benjamin-bunny ¶37-41] [src: peter-rabbit ¶27]
+  - 原文："he had heard about cats from his cousin, little Benjamin Bunny." [src: peter-rabbit ¶27]
+  - 原文："She sat there for five hours." [src: benjamin-bunny ¶41]

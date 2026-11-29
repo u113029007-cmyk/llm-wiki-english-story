@@ -1,4 +1,4 @@
-"""腳本 lint：AGENTS.md 第 7 節第 1-6 項。全過 exit 0，否則 exit 1。
+"""腳本 lint：AGENTS.md 第 7 節第 1-8 項。全過 exit 0，否則 exit 1。
 報告同時寫到 reports/lint-時間.md，作為檢查紀錄。
 用法：python3 scripts/lint.py
 """
@@ -42,7 +42,7 @@ def main():
     src_ids = set(re.findall(r"^\| `([\w-]+)` \|", sources_txt, re.M))
     pages = {p.stem: p for p in WIKI.rglob("*.md")}
     texts = {k: p.read_text(encoding="utf-8") for k, p in pages.items()}
-    fails = {i: [] for i in range(1, 7)}; warns = []; nq = nc = 0
+    fails = {i: [] for i in range(1, 9)}; warns = []; nq = nc = 0
 
     for name, t in texts.items():
         if name in ("log", "sources"):
@@ -116,8 +116,37 @@ def main():
         if f.name not in sources_txt:
             fails[6].append(f"raw/original/{f.name}: sources.md 沒有紀錄")
 
+    # 第 7 項：故事頁每一條有出處的條列，本身或下面的子條列要有英文原句（2026-11-29 加，檢查往前移）
+    # 第 8 項：角色、地點、整合、總覽頁引用的段落，故事頁也要引用（故事頁是總表，2026-11-29 加）
+    story_cited = set()
+    for name, p in pages.items():
+        if not p.is_relative_to(WIKI / "books" / "potter" / "stories"):
+            continue
+        rel = p.relative_to(ROOT)
+        lines = texts[name].splitlines()
+        for li, line in enumerate(lines):
+            for sid, spec in CITE.findall(line):
+                story_cited |= {(sid, n) for n in paras(spec)}
+            if not line.startswith("- ") or "[src:" not in line:
+                continue
+            block = [line]
+            j = li + 1
+            while j < len(lines) and lines[j].startswith("  "):
+                block.append(lines[j]); j += 1
+            if not any(QUOTE.search(b) for b in block):
+                fails[7].append(f"{rel} 第 {li + 1} 行: 沒有英文原句 → {line[:50]}")
+    for name, p in pages.items():
+        if not p.is_relative_to(WIKI / "books") or p.is_relative_to(WIKI / "books" / "potter" / "stories") \
+                or "/vocabulary/" in p.as_posix():
+            continue
+        rel = p.relative_to(ROOT)
+        miss = sorted({(sid, n) for sid, spec in CITE.findall(texts[name]) for n in paras(spec)} - story_cited)
+        for sid, n in miss:
+            fails[8].append(f"{rel}: `{sid} ¶{n}` 故事頁沒有引用這一段")
+
     names = {1: "英文引句在所標段落找得到", 2: "出處 ID 與段落存在", 3: "連結不斷", 4: "沒有孤兒頁",
-             5: "index.md 列出所有頁面", 6: "raw/ 都有版權紀錄"}
+             5: "index.md 列出所有頁面", 6: "raw/ 都有版權紀錄",
+             7: "故事頁每條都有英文原句", 8: "其他頁引用的段落故事頁都有"}
     ok = not any(fails.values())
     now = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).strftime("%Y-%m-%d %H:%M:%S")
     out = [f"# Lint 報告 {now}", "", f"結果：{'✅ 全部通過' if ok else '❌ 有失敗項目'}",

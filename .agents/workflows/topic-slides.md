@@ -13,20 +13,22 @@
 
 ## Graph
 ```
-檢索 wiki → [覆蓋率關卡] → 大綱 → (使用者確認) → 逐頁稿 → [出處檢查] → 渲染 HTML → [渲染檢查] → 交件（大綱存回 wiki）
-退回：使用者不同意 → 修大綱或補檢索；出處檢查失敗 → 只修那一頁稿；渲染檢查失敗 → 重新渲染（不改稿，除非是字太多 → 退回那一頁稿縮短）
+查詢 wiki、整理成 query 頁 → [覆蓋率關卡] → 大綱 → (使用者確認) → 逐頁稿 → [出處檢查] → 渲染 HTML → [渲染檢查] → [新對話審查] → 交件
+退回：覆蓋率不足 → 退回查詢；Wiki 本身缺資料 → 退回階段一補 Wiki；使用者不同意 → 修大綱或補檢索；出處檢查失敗 → 只修那一頁稿（缺英文原句是 Wiki 的問題 → 退回階段一）；渲染檢查失敗 → 重新渲染（不改稿，除非是字太多 → 退回那一頁稿縮短）；新對話審查找到問題 → 退回問題所在的關卡
+（2026-11-29 更新：補上「整理成 query 頁」與「新對話審查」兩個節點，原本只寫在完成標準與 log.md，和首頁 graph 不一致。缺英文原句改由 lint 第 7、8 項在階段一擋下。）
 ```
 
 ## 每一關只能看什麼、不能做什麼（講義 p.44）
 | 節點 | 只能看 | 產出 | 不能做 |
 |---|---|---|---|
-| 檢索 wiki | wiki/index.md、wiki/books/ | sources.md | 讀 raw/、用外部知識 |
+| 查詢 wiki、整理成 query 頁 | wiki/index.md、wiki/books/ | sources.md、wiki/books/potter/queries/ 的整合頁 | 讀 raw/、用外部知識 |
 | 覆蓋率關卡 | sources.md | 報告 | 改任何檔案（腳本） |
 | 大綱 | sources.md 列的 wiki 頁、images.md 的「篇／段落」欄 | outline.md | 使用 alt 描述、加 sources.md 以外的頁 |
 | 逐頁稿 | outline.md、該頁對應的 wiki 頁 | drafts/slide-NN.md | 引用該頁以外的內容 |
 | 出處檢查 | drafts/、wiki/、images.md | 報告 | 改稿（腳本） |
 | 渲染 HTML | drafts/（已通過出處檢查） | deck.html | 改任何一個字（由腳本 build_deck.py 產生，AI 不手寫） |
 | 渲染檢查 | deck.html、drafts/ | 截圖、報告 | 改任何檔案（腳本） |
+| 新對話審查 | reviews/review-prompt-N.md 指定的 wiki/、slides/ 檔案 | reviews/review-N.md | 看本次對話內容、改任何檔案 |
 
 ## 逐頁稿格式（腳本檢查依據）
 ```
